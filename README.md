@@ -29,8 +29,8 @@ scripts/                      # new_sibling_wiki.py — scaffold a wiki on anoth
 
 ## Guides
 
-- [Updating the wiki](docs/updating-the-wiki.md) — ingest, query, lint, revisit, troubleshooting
-- [Creating a sibling wiki](docs/creating-a-sibling-wiki.md) — start a new wiki like this one on a different subject
+- [Updating the wiki](https://github.com/PlateauPerspectives/wiki-llm/blob/main/docs/updating-the-wiki.md) — ingest, query, lint, revisit, troubleshooting
+- [Creating a sibling wiki](https://github.com/PlateauPerspectives/wiki-llm/blob/main/docs/creating-a-sibling-wiki.md) — start a new wiki like this one on a different subject
 
 ## Browsing
 
@@ -84,7 +84,7 @@ Paste the contents of `CLAUDE.md` into your first message at the start of each s
 
 ## Contributing
 
-This project supports multi-user collaboration. New contributors should start with `ONBOARDING.md` for a step-by-step setup guide, then [`docs/updating-the-wiki.md`](docs/updating-the-wiki.md).
+This project supports multi-user collaboration. New contributors should start with `ONBOARDING.md` for a step-by-step setup guide, then [`docs/updating-the-wiki.md`](https://github.com/PlateauPerspectives/wiki-llm/blob/main/docs/updating-the-wiki.md).
 
 Key workflow rules:
 - Push directly to `main` — a CI workflow automatically rebuilds the navigation tree after each push

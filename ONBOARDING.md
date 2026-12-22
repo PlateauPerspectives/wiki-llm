@@ -63,7 +63,7 @@ Everyone works directly on `main`. After each push, a GitHub Action rebuilds the
 
 ### 2. Do your work
 
-Use your AI assistant to ingest sources or update pages (see [`docs/updating-the-wiki.md`](docs/updating-the-wiki.md)). The AI will create and edit files in the `wiki/` folder on your computer.
+Use your AI assistant to ingest sources or update pages (see [`docs/updating-the-wiki.md`](https://github.com/PlateauPerspectives/wiki-llm/blob/main/docs/updating-the-wiki.md)). The AI will create and edit files in the `wiki/` folder on your computer.
 
 Before fetching any external URL, check `wiki/source-registry.md` to make sure it hasn't already been processed.
 
